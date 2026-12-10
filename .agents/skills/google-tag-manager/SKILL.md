@@ -1,5 +1,5 @@
 ---
-name: gtm
+name: google-tag-manager
 description: Explain Google Tag Manager terminology, architecture, container behavior, and REST API v2 using bundled official references. Use for GTM configuration analysis and API planning; live API access is not implemented.
 ---
 
