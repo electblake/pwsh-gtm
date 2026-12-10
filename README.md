@@ -17,7 +17,7 @@ Import-Module ./GoogleTagManager
 ```
 
 The build uses the selected .NET SDK to download [Google.Apis.TagManager.v2 1.78.0.4255](https://www.nuget.org/packages/Google.Apis.TagManager.v2/1.78.0.4255) and its transitive dependencies from NuGet into `GoogleTagManager/lib`.
-It removes stale build output, preserves runtime-specific dependency assets, and updates the manifest's `RequiredAssemblies` list from the resulting DLLs. The module version is unchanged.
+It preserves runtime-specific dependency assets and updates the manifest's `RequiredAssemblies` list from the resulting DLLs. Close PowerShell sessions that have imported the module before rebuilding with changed dependencies on Windows.
 The dependency graph is recorded in `sdk/packages.lock.json`. Generated assemblies are ignored by Git; rebuild after cloning.
 For distribution, include the entire `GoogleTagManager` directory after building.
 
@@ -25,18 +25,21 @@ For distribution, include the entire `GoogleTagManager` directory after building
 
 Enable the Tag Manager API in your Google Cloud project, configure the OAuth consent screen, and create an OAuth client with application type **Desktop app**.
 This client registration and its downloaded JSON are required before the first login; opening the browser cannot create the OAuth client registration.
-Save its downloaded client JSON as `client_secret.json` in your user configuration directory:
+Save the downloaded client JSON as `client_secret.json` in Downloads, then copy it to your user configuration directory:
 
 ```powershell
-Join-Path ([Environment]::GetFolderPath('ApplicationData')) 'GoogleTagManager' |
-    New-Item -ItemType Directory -Force
-Copy-Item ~/Downloads/client_secret.json (Join-Path ([Environment]::GetFolderPath('ApplicationData')) 'GoogleTagManager/client_secret.json')
+Get-Item -LiteralPath ~/Downloads/client_secret.json |
+    Copy-Item -Destination (
+        Join-Path ([Environment]::GetFolderPath('ApplicationData')) 'GoogleTagManager' |
+            ForEach-Object { [IO.Directory]::CreateDirectory($_).FullName } |
+            Join-Path -ChildPath 'client_secret.json'
+    )
 ```
 
 If the OAuth app is in testing, add your Google account as a test user.
 See Google's [desktop OAuth setup](https://developers.google.com/identity/protocols/oauth2/native-app) and [Tag Manager authorization guide](https://developers.google.com/tag-platform/tag-manager/api/v2/authorization).
 
-The default login opens your system browser for Google sign-in and consent, using OAuth 2.0 with PKCE and a local loopback callback.
+When no session exists, login displays the Google authorization URL and asks whether to open it automatically. Choose `y` to launch your system browser or `n` to open the displayed URL yourself. The command waits for sign-in and consent through a local loopback callback, using OAuth 2.0 with PKCE. A cached session skips the prompt.
 The requested scope is `https://www.googleapis.com/auth/tagmanager.readonly`; the signed-in user must have access to the intended GTM account.
 
 ```powershell
@@ -68,4 +71,4 @@ Import-Module Pester -MinimumVersion 5.7
 Invoke-Pester -Path ./tests -Output Detailed -CI
 ```
 
-The tests exercise login failure termination, default user configuration, cached OAuth credentials, pipeline input, and pagination through the real SDK with local HTTP responses. They do not perform live Google sign-in or API calls.
+The tests exercise login failure termination, default user configuration, cached OAuth credentials, both browser choices, a real loopback OAuth callback, pipeline input, and pagination through the real SDK with local HTTP responses. They do not perform live Google sign-in or API calls.

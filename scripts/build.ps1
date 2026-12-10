@@ -9,11 +9,6 @@ $libraryPath = Join-Path $modulePath 'lib'
 $projectPath = Join-Path $repositoryPath 'sdk/Gtm.Dependencies.csproj'
 $manifestPath = Join-Path $modulePath 'GoogleTagManager.psd1'
 
-# Remove stale dependencies, including runtime-specific assets from previous builds.
-New-Item -ItemType Directory -Path $libraryPath -Force | Out-Null
-$libraryPath = (Resolve-Path -LiteralPath $libraryPath).Path
-Get-ChildItem -LiteralPath $libraryPath -Force | Remove-Item -Recurse -Force
-
 dotnet build $projectPath --configuration Release --output $libraryPath `
     "-bl:$repositoryPath/build-{}.binlog"
 

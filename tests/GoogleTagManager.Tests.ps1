@@ -63,6 +63,72 @@ Describe 'Connect-GoogleTagManager' {
             $Path -eq [Environment]::GetFolderPath('ApplicationData') -and $ChildPath -eq 'GoogleTagManager/oauth'
         }
     }
+
+    It 'shows the URL, handles browser choice <Choice>, waits for auth, and pipes all account pages' -TestCases @(
+        @{ Choice = 'y'; BrowserLaunches = 1 }
+        @{ Choice = 'n'; BrowserLaunches = 0 }
+    ) {
+        param($Choice, $BrowserLaunches)
+        $fixture = [GtmHttpFixture]::new()
+        $fixture.AddResponse('{"access_token":"interactive-access-token","refresh_token":"interactive-refresh-token","expires_in":3600,"token_type":"Bearer"}')
+        $fixture.AddResponse('{"account":[{"accountId":"11"}],"nextPageToken":"next"}')
+        $fixture.AddResponse('{"account":[{"accountId":"22"}]}')
+        $configurationDirectory = Join-Path $TestDrive ([guid]::NewGuid().ToString('N'))
+        New-Item -ItemType Directory -Path $configurationDirectory | Out-Null
+        Set-Content (Join-Path $configurationDirectory 'client_secret.json') '{"installed":{"client_id":"interactive-test-client","client_secret":"interactive-test-secret"}}'
+        Mock Join-Path -ModuleName GoogleTagManager -ParameterFilter {
+            $ChildPath -in 'GoogleTagManager/oauth', 'GoogleTagManager/client_secret.json'
+        } -MockWith { [IO.Path]::Combine($configurationDirectory, ([IO.Path]::GetFileName($ChildPath))) }
+
+        $flowInitializer = [Google.Apis.Auth.OAuth2.Flows.GoogleAuthorizationCodeFlow+Initializer]::new()
+        $flowInitializer.HttpClientFactory = $fixture
+        $serviceInitializer = [Google.Apis.Services.BaseClientService+Initializer]::new()
+        $serviceInitializer.HttpClientFactory = $fixture
+        Mock New-Object -ModuleName GoogleTagManager -ParameterFilter {
+            $TypeName -eq 'Google.Apis.Auth.OAuth2.Flows.GoogleAuthorizationCodeFlow+Initializer'
+        } -MockWith { $flowInitializer }
+        Mock New-Object -ModuleName GoogleTagManager -ParameterFilter {
+            $TypeName -eq 'Google.Apis.Services.BaseClientService+Initializer'
+        } -MockWith { $serviceInitializer }
+
+        $loginUrls = [Collections.Generic.List[string]]::new()
+        $callbackTasks = [Collections.Generic.List[Threading.Tasks.Task[Net.Http.HttpResponseMessage]]]::new()
+        $callbackClient = [Net.Http.HttpClient]::new()
+        Mock Write-Host -ModuleName GoogleTagManager -MockWith {}
+        Mock Write-Host -ModuleName GoogleTagManager -ParameterFilter {
+            $Object -match '^https://accounts.google.com/'
+        } -MockWith { $loginUrls.Add([string] $Object) }
+        Mock Start-Process -ModuleName GoogleTagManager -MockWith {}
+        Mock Read-Host -ModuleName GoogleTagManager -MockWith {
+            $loginUrls.Count | Should -Be 1
+            $fixture.Requests.Count | Should -Be 0
+            $query = [System.Web.HttpUtility]::ParseQueryString(([uri] $loginUrls[0]).Query)
+            $query['code_challenge_method'] | Should -BeExactly 'S256'
+            $query['scope'] | Should -BeExactly 'https://www.googleapis.com/auth/tagmanager.readonly'
+            $callbackTasks.Add($callbackClient.GetAsync(
+                ('{0}?code=test-code&state={1}' -f $query['redirect_uri'], [uri]::EscapeDataString($query['state']))
+            ))
+            $Choice
+        }
+
+        Connect-GoogleTagManager | Get-GoogleTagManagerAccount |
+            Select-Object -ExpandProperty AccountId | Should -Be @('11', '22')
+        $callbackTasks[0].GetAwaiter().GetResult().StatusCode | Should -Be ([Net.HttpStatusCode]::OK)
+        $fixture.Requests.Count | Should -Be 3
+        $fixture.Requests[2] | Should -BeExactly 'https://tagmanager.googleapis.com/tagmanager/v2/accounts?pageToken=next'
+        Should -Invoke Read-Host -ModuleName GoogleTagManager -Times 1 -Exactly
+        Should -Invoke Start-Process -ModuleName GoogleTagManager -Times $BrowserLaunches -Exactly
+        Should -Invoke Write-Host -ModuleName GoogleTagManager -Times 1 -Exactly -ParameterFilter {
+            $Object -eq 'Waiting for Google authentication. Complete sign-in in your browser.'
+        }
+
+        $fixture.AddResponse('{"account":[{"accountId":"33"}]}')
+        Connect-GoogleTagManager | Get-GoogleTagManagerAccount |
+            Select-Object -ExpandProperty AccountId | Should -BeExactly '33'
+        Should -Invoke Read-Host -ModuleName GoogleTagManager -Times 1 -Exactly
+        $fixture.Requests.Count | Should -Be 4
+        $callbackClient.Dispose()
+    }
 }
 
 Describe 'Get-GoogleTagManagerAccount' {
