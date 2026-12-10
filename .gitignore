@@ -1,0 +1,29 @@
+# .NET build output (at any project depth)
+[Bb]in/
+[Oo]bj/
+/artifacts/
+/dist/
+
+# Generated PowerShell module dependencies and release packages
+/GoogleTagManager/lib/
+/GoogleTagManager-*.zip
+*.nupkg
+*.snupkg
+
+# Build logs, test results, and coverage
+*.binlog
+tests/fixtures/bin/
+tests/fixtures/obj/
+TestResults/
+/TestResults.xml
+/testResults.xml
+/coverage/
+*.coverage
+*.coveragexml
+
+# Local Visual Studio and PowerShell editor state
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates

@@ -1,0 +1,452 @@
+{
+  "platform": "Google Tag Manager",
+  "reference_date": "2026-12-08",
+  "reference_count": 49,
+  "documentation_pages": 47,
+  "documentation_indexes": 2,
+  "capture_tool": "C:\\Users\\shoji\\.skills-manager\\skills\\reference-mirror\\scripts\\mirror_reference_sources.py",
+  "references": [
+    {
+      "path": "developers.google.com/tag-platform/gtagjs/configure.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/gtagjs/configure",
+      "final_url": "https://developers.google.com/tag-platform/gtagjs/configure",
+      "content_type": "text/markdown",
+      "sha256": "beb2b6021d6632b150a466126ff231f05403f65b15d8b70c8111a905bef02f3e",
+      "retrieved": "2026-12-08T16:54:08.141419+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/gtagjs/reference/parameters.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/gtagjs/reference/parameters",
+      "final_url": "https://developers.google.com/tag-platform/gtagjs/reference/parameters",
+      "content_type": "text/markdown",
+      "sha256": "a7d3db524f2a06a6586b8c9908714bee40f4d5c71e0c5482d435982214cc4d68",
+      "retrieved": "2026-12-08T16:54:08.528298+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/gtagjs/reference.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/gtagjs/reference",
+      "final_url": "https://developers.google.com/tag-platform/gtagjs/reference",
+      "content_type": "text/markdown",
+      "sha256": "772ae3e6ce3255de0546acdcf162443595ec83075ecb3e7f75ac9e1a66a89c97",
+      "retrieved": "2026-12-08T16:54:08.331911+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/gtagjs/routing.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/gtagjs/routing",
+      "final_url": "https://developers.google.com/tag-platform/gtagjs/routing",
+      "content_type": "text/markdown",
+      "sha256": "ad4b797d161c25abcdf5951703abd898ef1debda809d653f26cf2fb042aa77b2",
+      "retrieved": "2026-12-08T16:54:08.759706+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/gtagjs.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/gtagjs",
+      "final_url": "https://developers.google.com/tag-platform/gtagjs",
+      "content_type": "text/markdown",
+      "sha256": "7314f5ac57aec1f0557ce9a7c3d4e9a6ccddb841e1258462b0a2372bf26f2d92",
+      "retrieved": "2026-12-08T16:54:06.977656+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/security/guides/consent.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/security/guides/consent",
+      "final_url": "https://developers.google.com/tag-platform/security/guides/consent",
+      "content_type": "text/markdown",
+      "sha256": "38cfe55fe7ffb864d1e333fa6bdcf053806915862cced633ef89d7c90b1641af",
+      "retrieved": "2026-12-08T16:54:13.320134+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/security/guides/csp.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/security/guides/csp",
+      "final_url": "https://developers.google.com/tag-platform/security/guides/csp",
+      "content_type": "text/markdown",
+      "sha256": "ac6184eb2aa362cda097d253d8471b06f1d48f2e66102806d3b277677ca3194e",
+      "retrieved": "2026-12-08T16:54:13.612451+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags",
+      "content_type": "text/markdown",
+      "sha256": "3ace80bd129f877a77ec61ac6505e167af86691031976b536a58556450110636",
+      "retrieved": "2026-12-08T16:54:15.429867+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers",
+      "content_type": "text/markdown",
+      "sha256": "c8e8fa500c22584aca31af34a423ef21e43e59bf358e884c005fbef9d5f75d97",
+      "retrieved": "2026-12-08T16:55:44.050771+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables",
+      "content_type": "text/markdown",
+      "sha256": "6f5dd2096d2ebe24cc95ccc966315d26cf858d213cac8460009023ee978f5625",
+      "retrieved": "2026-12-08T16:55:44.283605+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/v2/authorization.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/api/v2/authorization",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/v2/authorization",
+      "content_type": "text/markdown",
+      "sha256": "1adba8ac4eec182e4947c5392baf346015f8358ecb6f5b0da72ba8632adcec5e",
+      "retrieved": "2026-12-08T16:55:44.585514+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/v2/devguide.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/api/v2/devguide",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/v2/devguide",
+      "content_type": "text/markdown",
+      "sha256": "a3eda27ace525a0f48ae63fcefbaeb2a1fd8b2f7fa2a1abb6fa8adbd2d03bc51",
+      "retrieved": "2026-12-08T16:54:14.089731+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/v2/libraries.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/api/v2/libraries",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/v2/libraries",
+      "content_type": "text/markdown",
+      "sha256": "08396b838216f0c3f5fde39c9661e9d43e6479faf1e8a8694567f4ea5488c345",
+      "retrieved": "2026-12-08T16:54:14.768461+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/v2/parameters.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/api/v2/parameters",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/v2/parameters",
+      "content_type": "text/markdown",
+      "sha256": "13e4f7e3508b64692825067fcb63e96607edb439045718859229e5b018890ff3",
+      "retrieved": "2026-12-08T16:55:44.834248+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/v2/performance.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/api/v2/performance",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/v2/performance",
+      "content_type": "text/markdown",
+      "sha256": "76eb7e266d2a5fd24a6d8daeb2e3c194ba4ee714df52c89494dfb65f5a833b10",
+      "retrieved": "2026-12-08T16:55:45.313233+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/v2.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/api/v2",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/v2",
+      "content_type": "text/markdown",
+      "sha256": "d453218584f1101327ea66778392d1bfd93e248a858f669511e71a1d3a7e8101",
+      "retrieved": "2026-12-08T16:54:13.812067+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/datalayer.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/datalayer",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/datalayer",
+      "content_type": "text/markdown",
+      "sha256": "250dc07c18b80f6bf648aac32cb4de7321e950d63cc440edda9f78e9f8846e14",
+      "retrieved": "2026-12-08T16:54:06.245324+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/templates/api.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/templates/api",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/templates/api",
+      "content_type": "text/markdown",
+      "sha256": "6746d70bccc3dfd5ecace41561ea8a6b5607e6630e738ca1e45b359a6bb8c0ec",
+      "retrieved": "2026-12-08T16:54:09.270661+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/templates/consent-apis.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/templates/consent-apis",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/templates/consent-apis",
+      "content_type": "text/markdown",
+      "sha256": "466008abe31af5ebdabb0f455d1b4f5d56411768e0277904c27f1981a9c90767",
+      "retrieved": "2026-12-08T16:54:12.547079+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/templates/convert-existing-tag.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/templates/convert-existing-tag",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/templates/convert-existing-tag",
+      "content_type": "text/markdown",
+      "sha256": "9f104b652757fa5a87d4b3877aafbf7444ddf9a47dd15d6fdd875fe84209c774",
+      "retrieved": "2026-12-08T16:54:10.981542+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/templates/permissions.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/templates/permissions",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/templates/permissions",
+      "content_type": "text/markdown",
+      "sha256": "078e28eb5eca929103c21cbaee994276b0d56d3f616120bb647a91ff22173363",
+      "retrieved": "2026-12-08T16:54:10.104447+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/templates/policies.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/templates/policies",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/templates/policies",
+      "content_type": "text/markdown",
+      "sha256": "50c7199045c6de65d20474777eecf372bb3acb96e6563ec32ddd867ddb40d5e8",
+      "retrieved": "2026-12-08T16:54:10.771083+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/templates/sandboxed-javascript.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/templates/sandboxed-javascript",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/templates/sandboxed-javascript",
+      "content_type": "text/markdown",
+      "sha256": "658c951c5004b801152c3fd18a84032f9b8f2a197a0d0a565ba8e0b103c57ceb",
+      "retrieved": "2026-12-08T16:54:09.900750+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/templates/standard-library.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/templates/standard-library",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/templates/standard-library",
+      "content_type": "text/markdown",
+      "sha256": "e661b64f79a9d21970ba86ddd99b5ab84016abfe8bcc37add32ee1c04a4762be",
+      "retrieved": "2026-12-08T16:54:09.628984+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/templates/style.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/templates/style",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/templates/style",
+      "content_type": "text/markdown",
+      "sha256": "de6d88d3bd3372e7dd17f579da3a3ce217a30a1529a1eb10997566b589e2c1da",
+      "retrieved": "2026-12-08T16:54:11.349442+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/templates/tests.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/templates/tests",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/templates/tests",
+      "content_type": "text/markdown",
+      "sha256": "8d5f7bb31ae099eb1d03b22b417859543b1edf819eec7cda279b3ef8fe2a452d",
+      "retrieved": "2026-12-08T16:54:11.552269+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/templates.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/templates",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/templates",
+      "content_type": "text/markdown",
+      "sha256": "2dbfde1b3fe18082788ed5f0159f88cac2739900d36d4359ceae48e0156623c4",
+      "retrieved": "2026-12-08T16:54:09.016900+00:00"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager.md",
+      "domain": "developers.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager",
+      "content_type": "text/markdown",
+      "sha256": "d17e001f414e64c57566131bf49cff6df7fc7f23bb1463b557d2e69dccaad753",
+      "retrieved": "2026-12-08T16:54:05.433866+00:00"
+    },
+    {
+      "path": "github.com/google/google-api-javascript-client.md",
+      "domain": "github.com",
+      "source_url": "https://developers.google.com/api-client-library/javascript/start/start-js",
+      "final_url": "https://github.com/google/google-api-javascript-client",
+      "content_type": "text/html",
+      "sha256": "d98d02e56f44d0cf0dcdd3325db02307b0067fefb02d8e9cdd15c466864dd40b",
+      "retrieved": "2026-12-08T16:56:21.352148+00:00"
+    },
+    {
+      "path": "github.com/llms.md",
+      "domain": "github.com",
+      "source_url": "https://github.com/llms.txt",
+      "final_url": "https://github.com/llms.txt",
+      "content_type": "text/plain",
+      "sha256": "91720a675b855bd676c69eb4aa450a74a8b5812332bafae6d4abe7d871783ddd",
+      "retrieved": "2026-12-08T16:57:27.107230+00:00"
+    },
+    {
+      "path": "raw.githubusercontent.com/google/google-api-javascript-client/master/docs/reference.md",
+      "domain": "raw.githubusercontent.com",
+      "source_url": "https://raw.githubusercontent.com/google/google-api-javascript-client/master/docs/reference.md",
+      "final_url": "https://raw.githubusercontent.com/google/google-api-javascript-client/master/docs/reference.md",
+      "content_type": "text/plain",
+      "sha256": "95dddf702696c90f90a3feff0631a5ecca6027a47800a027a1f98631bb869391",
+      "retrieved": "2026-12-08T16:56:20.567720+00:00"
+    },
+    {
+      "path": "raw.githubusercontent.com/google/google-api-javascript-client/master/overview.md",
+      "domain": "raw.githubusercontent.com",
+      "source_url": "https://raw.githubusercontent.com/google/google-api-javascript-client/master/README.md",
+      "final_url": "https://raw.githubusercontent.com/google/google-api-javascript-client/master/README.md",
+      "content_type": "text/plain",
+      "sha256": "686fc70f71197be772c4d146e9f99ceaa2b77f65feca59e1dd515cf0082d3f28",
+      "retrieved": "2026-12-08T16:56:20.426976+00:00"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/14842164.md",
+      "domain": "support.google.com",
+      "source_url": "https://developers.google.com/tag-platform/tag-manager/web",
+      "final_url": "https://support.google.com/tagmanager/answer/14842164",
+      "content_type": "text/html",
+      "sha256": "a591b6acf18079dd87bf86fc9e9ef6ec89a4cc3590d1d6fe9e3426f7320c0c2b",
+      "retrieved": "2026-12-08T16:54:06.043456+00:00"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/2772421--ec07f9bd.md",
+      "domain": "support.google.com",
+      "source_url": "https://support.google.com/tagmanager/answer/2772421?hl=en",
+      "final_url": "https://support.google.com/tagmanager/answer/2772421?hl=en",
+      "content_type": "text/html",
+      "sha256": "2c9dee1ab9aa601b775bdde57667c7fd887f60fd9fcfdc79a1e29d4b2fb2db90",
+      "retrieved": "2026-12-08T16:54:18.334389+00:00"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/2772488--ec07f9bd.md",
+      "domain": "support.google.com",
+      "source_url": "https://support.google.com/tagmanager/answer/2772488?hl=en",
+      "final_url": "https://support.google.com/tagmanager/answer/2772488?hl=en",
+      "content_type": "text/html",
+      "sha256": "3c5074fb83a06e4a8a238ab49e77e68381f8a2c5e27787cc780db11fe7a7613e",
+      "retrieved": "2026-12-08T16:54:16.855786+00:00"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/6107056--ec07f9bd.md",
+      "domain": "support.google.com",
+      "source_url": "https://support.google.com/tagmanager/answer/6107056?hl=en",
+      "final_url": "https://support.google.com/tagmanager/answer/6107056?hl=en",
+      "content_type": "text/html",
+      "sha256": "67c3eab1b1876ed9047e988618d7c3ac092b5d2c0924d7a538ed7ada5d521edd",
+      "retrieved": "2026-12-08T16:54:20.969424+00:00"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/6107167--ec07f9bd.md",
+      "domain": "support.google.com",
+      "source_url": "https://support.google.com/tagmanager/answer/6107167?hl=en",
+      "final_url": "https://support.google.com/tagmanager/answer/6107167?hl=en",
+      "content_type": "text/html",
+      "sha256": "729620c85e69b17dadc6f03cda25018f41b643e297bfb5f4227d2ea966b9fc22",
+      "retrieved": "2026-12-08T16:54:17.356599+00:00"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/6238868--ec07f9bd.md",
+      "domain": "support.google.com",
+      "source_url": "https://support.google.com/tagmanager/answer/6238868?hl=en",
+      "final_url": "https://support.google.com/tagmanager/answer/6238868?hl=en",
+      "content_type": "text/html",
+      "sha256": "f56d8aeea3d601fc2d769c61b485151bfa3d4f641622cb9e8bc54459ec10f38d",
+      "retrieved": "2026-12-08T16:54:17.908248+00:00"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/6279951--ec07f9bd.md",
+      "domain": "support.google.com",
+      "source_url": "https://support.google.com/tagmanager/answer/6279951?hl=en",
+      "final_url": "https://support.google.com/tagmanager/answer/6279951?hl=en",
+      "content_type": "text/html",
+      "sha256": "7482077737bf52d62cef34bddd26e76e42f12844c65ec5d6f6b76f105911549e",
+      "retrieved": "2026-12-08T16:54:18.705779+00:00"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/7679219--ec07f9bd.md",
+      "domain": "support.google.com",
+      "source_url": "https://support.google.com/tagmanager/answer/7679219?hl=en",
+      "final_url": "https://support.google.com/tagmanager/answer/7679219?hl=en",
+      "content_type": "text/html",
+      "sha256": "064d4020883b5181d53995c71fb2aef3152e5f5ba4d025cc035976e8244a7c46",
+      "retrieved": "2026-12-08T16:54:20.521886+00:00"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/7679318--ec07f9bd.md",
+      "domain": "support.google.com",
+      "source_url": "https://support.google.com/tagmanager/answer/7679318?hl=en",
+      "final_url": "https://support.google.com/tagmanager/answer/7679318?hl=en",
+      "content_type": "text/html",
+      "sha256": "d9c95f0783032ab67d3fcb110d8b85b6e7999ebfed9afc6017b55d2c76959d36",
+      "retrieved": "2026-12-08T16:54:19.133152+00:00"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/7679319--ec07f9bd.md",
+      "domain": "support.google.com",
+      "source_url": "https://support.google.com/tagmanager/answer/7679319?hl=en",
+      "final_url": "https://support.google.com/tagmanager/answer/7679319?hl=en",
+      "content_type": "text/html",
+      "sha256": "a5ccd1f720a4ed1d18c8ee9b619a6e59ae6de912d640d417bed730f5dbfe2a8d",
+      "retrieved": "2026-12-08T16:54:19.969205+00:00"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/7683362--ec07f9bd.md",
+      "domain": "support.google.com",
+      "source_url": "https://support.google.com/tagmanager/answer/7683362?hl=en",
+      "final_url": "https://support.google.com/tagmanager/answer/7683362?hl=en",
+      "content_type": "text/html",
+      "sha256": "83cfc383c7158d117b20c496f6a72c74e2c21fed88f3dff5849131bdc55b5e1e",
+      "retrieved": "2026-12-08T16:54:19.541127+00:00"
+    },
+    {
+      "path": "web.dev/articles/controlling-third-party-scripts.md.md",
+      "domain": "web.dev",
+      "source_url": "https://web.dev/articles/controlling-third-party-scripts.md.txt",
+      "final_url": "https://web.dev/articles/controlling-third-party-scripts.md.txt",
+      "content_type": "text/markdown",
+      "sha256": "f7f821d89c04d58b7b8658ef972df82f20966283ac501bf809e5e841f9f41ba5",
+      "retrieved": "2026-12-08T16:55:45.713579+00:00"
+    },
+    {
+      "path": "web.dev/articles/efficiently-load-third-party-javascript.md.md",
+      "domain": "web.dev",
+      "source_url": "https://web.dev/articles/efficiently-load-third-party-javascript.md.txt",
+      "final_url": "https://web.dev/articles/efficiently-load-third-party-javascript.md.txt",
+      "content_type": "text/markdown",
+      "sha256": "61a9d7784e42750ecf734b640c0669b914e9dfdbfaf3e8678cd7d54d94ef336d",
+      "retrieved": "2026-12-08T16:55:45.882399+00:00"
+    },
+    {
+      "path": "web.dev/articles/identify-slow-third-party-javascript.md.md",
+      "domain": "web.dev",
+      "source_url": "https://web.dev/articles/identify-slow-third-party-javascript.md.txt",
+      "final_url": "https://web.dev/articles/identify-slow-third-party-javascript.md.txt",
+      "content_type": "text/markdown",
+      "sha256": "d97408ca6ea49744d4925888df5b0f52b3a26648bc6f5cba76f4dc4526428fd3",
+      "retrieved": "2026-12-08T16:55:46.072064+00:00"
+    },
+    {
+      "path": "web.dev/articles/llms.md",
+      "domain": "web.dev",
+      "source_url": "https://web.dev/articles/llms.txt",
+      "final_url": "https://web.dev/articles/llms.txt",
+      "content_type": "text/markdown",
+      "sha256": "a1b304609ed5695f9d7495d1b0198198c60cd9565e88f832915d1c4844b5c646",
+      "retrieved": "2026-12-08T16:55:45.522304+00:00"
+    },
+    {
+      "path": "web.dev/articles/tag-best-practices.md",
+      "domain": "web.dev",
+      "source_url": "https://web.dev/articles/tag-best-practices",
+      "final_url": "https://web.dev/articles/tag-best-practices",
+      "content_type": "text/markdown",
+      "sha256": "32b2dc4b34a781d58c4fe147ac85501cc57f2398fb1a2389fb85b64eb543a3d3",
+      "retrieved": "2026-12-08T16:54:16.241424+00:00"
+    },
+    {
+      "path": "web.dev/articles/third-party-javascript.md.md",
+      "domain": "web.dev",
+      "source_url": "https://web.dev/articles/third-party-javascript.md.txt",
+      "final_url": "https://web.dev/articles/third-party-javascript.md.txt",
+      "content_type": "text/markdown",
+      "sha256": "93d11d05474ae52f06e0602c5db24ce10247dcb28ae1b82a1e4e1c0611f76932",
+      "retrieved": "2026-12-08T16:55:46.270801+00:00"
+    }
+  ],
+  "notes": "Source URLs records redirect aliases, llms.txt checks, and the unavailable REST v2 landing URL. Original HTML response bytes are inventoried separately in RAW_SOURCE_MANIFEST.json."
+}

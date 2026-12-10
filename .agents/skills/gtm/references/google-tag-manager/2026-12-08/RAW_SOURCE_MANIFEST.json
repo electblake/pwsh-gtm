@@ -1,0 +1,74 @@
+[
+  {
+    "url": "https://developers.google.com/tag-platform/tag-manager/web",
+    "final_url": "https://support.google.com/tagmanager/answer/14842164",
+    "path": "support.google.com/tagmanager/answer/14842164.html",
+    "sha256": "8ac01d46696bdf3a6d40a09aa2d9d5ed5ca5e715a65d013a7f572ed3dc30c898"
+  },
+  {
+    "url": "https://support.google.com/tagmanager/answer/2772488?hl=en",
+    "final_url": "https://support.google.com/tagmanager/answer/2772488?hl=en",
+    "path": "support.google.com/tagmanager/answer/2772488--ec07f9bd.html",
+    "sha256": "337ea1363b550c2972e1a1759943466a9012c5bbb13535362ec45cc4b864c901"
+  },
+  {
+    "url": "https://support.google.com/tagmanager/answer/6107167?hl=en",
+    "final_url": "https://support.google.com/tagmanager/answer/6107167?hl=en",
+    "path": "support.google.com/tagmanager/answer/6107167--ec07f9bd.html",
+    "sha256": "934e8c7ac7f4b36b713c8db1c6c7b9bc40a99d1edef62acd8e2385326a2e6b15"
+  },
+  {
+    "url": "https://support.google.com/tagmanager/answer/6238868?hl=en",
+    "final_url": "https://support.google.com/tagmanager/answer/6238868?hl=en",
+    "path": "support.google.com/tagmanager/answer/6238868--ec07f9bd.html",
+    "sha256": "a92b171032b9166389c4b03e640b47ac4f50bae4855422a52657ae3c615a1df8"
+  },
+  {
+    "url": "https://support.google.com/tagmanager/answer/2772421?hl=en",
+    "final_url": "https://support.google.com/tagmanager/answer/2772421?hl=en",
+    "path": "support.google.com/tagmanager/answer/2772421--ec07f9bd.html",
+    "sha256": "8021762e0138c785819741e2976d2e7ea6b749d38c6178e008812d8ceaad7f00"
+  },
+  {
+    "url": "https://support.google.com/tagmanager/answer/6279951?hl=en",
+    "final_url": "https://support.google.com/tagmanager/answer/6279951?hl=en",
+    "path": "support.google.com/tagmanager/answer/6279951--ec07f9bd.html",
+    "sha256": "06ea43b927e513823bd1ffc36c87b4fd4ada9c20b5c63e979b595b96bbcc4570"
+  },
+  {
+    "url": "https://support.google.com/tagmanager/answer/7679318?hl=en",
+    "final_url": "https://support.google.com/tagmanager/answer/7679318?hl=en",
+    "path": "support.google.com/tagmanager/answer/7679318--ec07f9bd.html",
+    "sha256": "2201b51067056aa61265e8489e9655ec06c893a2874a26ea660b1797dd9ad734"
+  },
+  {
+    "url": "https://support.google.com/tagmanager/answer/7683362?hl=en",
+    "final_url": "https://support.google.com/tagmanager/answer/7683362?hl=en",
+    "path": "support.google.com/tagmanager/answer/7683362--ec07f9bd.html",
+    "sha256": "d13828ca26f2836e6f07f280f3b14d295f9c677035d0ad1da5c90c493079e677"
+  },
+  {
+    "url": "https://support.google.com/tagmanager/answer/7679319?hl=en",
+    "final_url": "https://support.google.com/tagmanager/answer/7679319?hl=en",
+    "path": "support.google.com/tagmanager/answer/7679319--ec07f9bd.html",
+    "sha256": "7d414637583863335359cc4a53c17f517e42501f2056f17df4b68167b2a74195"
+  },
+  {
+    "url": "https://support.google.com/tagmanager/answer/7679219?hl=en",
+    "final_url": "https://support.google.com/tagmanager/answer/7679219?hl=en",
+    "path": "support.google.com/tagmanager/answer/7679219--ec07f9bd.html",
+    "sha256": "5ea3e658ed256bab99f6da6a37d06d2ef30702fd5dde59c6df730fa1bd7416ae"
+  },
+  {
+    "url": "https://support.google.com/tagmanager/answer/6107056?hl=en",
+    "final_url": "https://support.google.com/tagmanager/answer/6107056?hl=en",
+    "path": "support.google.com/tagmanager/answer/6107056--ec07f9bd.html",
+    "sha256": "d674e759234cf5ab6a0d313a95ac32ba2d82ddce0061215e2eb37f2c3d6a33e2"
+  },
+  {
+    "url": "https://developers.google.com/api-client-library/javascript/start/start-js",
+    "final_url": "https://github.com/google/google-api-javascript-client",
+    "path": "github.com/google/google-api-javascript-client.html",
+    "sha256": "c29930785a0b67337a31a701e5cf446cdbe13e0b140f88c9332e432f31a10c4e"
+  }
+]

@@ -1,0 +1,964 @@
+{
+  "capture_date": "2026-12-10",
+  "api_version": "v2",
+  "discovery_revision": "20261207",
+  "sources": [
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts/get",
+      "retrieved": "2026-12-10T19:41:53.878187+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts/list",
+      "retrieved": "2026-12-10T19:41:53.519742+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts/update",
+      "retrieved": "2026-12-10T19:41:53.773828+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/combine.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/combine",
+      "retrieved": "2026-12-10T19:41:52.568877+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/combine",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/create.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/create",
+      "retrieved": "2026-12-10T19:41:52.927619+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/create",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/delete",
+      "retrieved": "2026-12-10T19:41:52.553878+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/get",
+      "retrieved": "2026-12-10T19:41:52.762413+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/list",
+      "retrieved": "2026-12-10T19:41:52.743401+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/lookup.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/lookup",
+      "retrieved": "2026-12-10T19:41:52.764401+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/lookup",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/move_tag_id.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/move_tag_id",
+      "retrieved": "2026-12-10T19:41:53.738855+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/move_tag_id",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/snippet.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/snippet",
+      "retrieved": "2026-12-10T19:41:53.154670+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/snippet",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/update",
+      "retrieved": "2026-12-10T19:41:53.069675+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.destinations/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.destinations/get",
+      "retrieved": "2026-12-10T19:41:46.910178+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.destinations/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.destinations/link.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.destinations/link",
+      "retrieved": "2026-12-10T19:41:46.914194+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.destinations/link",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.destinations/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.destinations/list",
+      "retrieved": "2026-12-10T19:41:46.887357+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.destinations/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.destinations.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.destinations",
+      "retrieved": "2026-12-10T19:41:47.025954+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.destinations",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/create.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/create",
+      "retrieved": "2026-12-10T19:41:47.550881+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/create",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/delete",
+      "retrieved": "2026-12-10T19:41:47.103150+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/get",
+      "retrieved": "2026-12-10T19:41:47.248218+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/list",
+      "retrieved": "2026-12-10T19:41:47.550881+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/reauthorize.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/reauthorize",
+      "retrieved": "2026-12-10T19:41:47.400744+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/reauthorize",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/update",
+      "retrieved": "2026-12-10T19:41:47.580536+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments",
+      "retrieved": "2026-12-10T19:41:47.121185+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.environments",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers",
+      "retrieved": "2026-12-10T19:41:47.220748+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.version_headers/latest.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.version_headers/latest",
+      "retrieved": "2026-12-10T19:41:47.689327+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.version_headers/latest",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.version_headers/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.version_headers/list",
+      "retrieved": "2026-12-10T19:41:47.806840+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.version_headers/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.version_headers.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.version_headers",
+      "retrieved": "2026-12-10T19:41:47.420276+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.version_headers",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/delete",
+      "retrieved": "2026-12-10T19:41:49.205291+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/get",
+      "retrieved": "2026-12-10T19:41:47.782851+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/live.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/live",
+      "retrieved": "2026-12-10T19:41:47.918963+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/live",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/publish.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/publish",
+      "retrieved": "2026-12-10T19:41:48.194172+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/publish",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/set_latest.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/set_latest",
+      "retrieved": "2026-12-10T19:41:48.258048+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/set_latest",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/undelete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/undelete",
+      "retrieved": "2026-12-10T19:41:47.978230+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/undelete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/update",
+      "retrieved": "2026-12-10T19:41:48.140516+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions",
+      "retrieved": "2026-12-10T19:41:47.788263+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.versions",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/bulk_update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/bulk_update",
+      "retrieved": "2026-12-10T19:41:52.029043+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/bulk_update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/create.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/create",
+      "retrieved": "2026-12-10T19:41:51.979044+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/create",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/create_version.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/create_version",
+      "retrieved": "2026-12-10T19:41:53.077676+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/create_version",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/delete",
+      "retrieved": "2026-12-10T19:41:51.956045+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/get",
+      "retrieved": "2026-12-10T19:41:52.074176+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/getStatus.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/getStatus",
+      "retrieved": "2026-12-10T19:41:52.198421+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/getStatus",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/list",
+      "retrieved": "2026-12-10T19:41:52.586122+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/quick_preview.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/quick_preview",
+      "retrieved": "2026-12-10T19:41:52.359740+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/quick_preview",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/resolve_conflict.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/resolve_conflict",
+      "retrieved": "2026-12-10T19:41:52.216422+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/resolve_conflict",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/sync.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/sync",
+      "retrieved": "2026-12-10T19:41:52.303911+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/sync",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/update",
+      "retrieved": "2026-12-10T19:41:52.390738+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables/create.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables/create",
+      "retrieved": "2026-12-10T19:41:48.363346+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables/create",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables/delete",
+      "retrieved": "2026-12-10T19:41:48.670316+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables/list",
+      "retrieved": "2026-12-10T19:41:48.929316+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables/revert.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables/revert",
+      "retrieved": "2026-12-10T19:41:48.670316+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables/revert",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables",
+      "retrieved": "2026-12-10T19:41:48.405205+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.built_in_variables",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/create.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/create",
+      "retrieved": "2026-12-10T19:41:48.619291+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/create",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/delete",
+      "retrieved": "2026-12-10T19:41:48.821728+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/get",
+      "retrieved": "2026-12-10T19:41:48.844729+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/list",
+      "retrieved": "2026-12-10T19:41:49.186195+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/revert.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/revert",
+      "retrieved": "2026-12-10T19:41:48.850389+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/revert",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/update",
+      "retrieved": "2026-12-10T19:41:49.059895+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients",
+      "retrieved": "2026-12-10T19:41:48.610291+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.clients",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/create.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/create",
+      "retrieved": "2026-12-10T19:41:49.059895+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/create",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/delete",
+      "retrieved": "2026-12-10T19:41:49.135674+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/entities.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/entities",
+      "retrieved": "2026-12-10T19:41:49.297021+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/entities",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/get",
+      "retrieved": "2026-12-10T19:41:49.259907+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/list",
+      "retrieved": "2026-12-10T19:41:49.434813+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/move_entities_to_folder.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/move_entities_to_folder",
+      "retrieved": "2026-12-10T19:41:49.345242+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/move_entities_to_folder",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/revert.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/revert",
+      "retrieved": "2026-12-10T19:41:49.377603+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/revert",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/update",
+      "retrieved": "2026-12-10T19:41:49.557581+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders",
+      "retrieved": "2026-12-10T19:41:49.097140+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.folders",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/create.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/create",
+      "retrieved": "2026-12-10T19:41:49.558581+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/create",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/delete",
+      "retrieved": "2026-12-10T19:41:49.535040+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/get",
+      "retrieved": "2026-12-10T19:41:49.717465+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/list",
+      "retrieved": "2026-12-10T19:41:49.626147+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/update",
+      "retrieved": "2026-12-10T19:41:49.642789+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config",
+      "retrieved": "2026-12-10T19:41:49.449972+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.gtag_config",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces",
+      "retrieved": "2026-12-10T19:41:48.432552+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/create.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/create",
+      "retrieved": "2026-12-10T19:41:49.729057+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/create",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/delete",
+      "retrieved": "2026-12-10T19:41:49.838899+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/get",
+      "retrieved": "2026-12-10T19:41:49.823907+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/list",
+      "retrieved": "2026-12-10T19:41:49.804881+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/revert.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/revert",
+      "retrieved": "2026-12-10T19:41:50.107557+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/revert",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/update",
+      "retrieved": "2026-12-10T19:41:49.966609+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/create.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/create",
+      "retrieved": "2026-12-10T19:41:49.998536+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/create",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/delete",
+      "retrieved": "2026-12-10T19:41:50.042219+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/get",
+      "retrieved": "2026-12-10T19:41:50.190609+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/import_from_gallery.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/import_from_gallery",
+      "retrieved": "2026-12-10T19:41:50.150787+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/import_from_gallery",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/list",
+      "retrieved": "2026-12-10T19:41:50.273601+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/revert.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/revert",
+      "retrieved": "2026-12-10T19:41:50.184601+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/revert",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/update",
+      "retrieved": "2026-12-10T19:41:50.225601+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates",
+      "retrieved": "2026-12-10T19:41:49.985415+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.templates",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/create.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/create",
+      "retrieved": "2026-12-10T19:41:50.461754+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/create",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/delete",
+      "retrieved": "2026-12-10T19:41:50.604512+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/get",
+      "retrieved": "2026-12-10T19:41:50.408025+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/list",
+      "retrieved": "2026-12-10T19:41:50.539601+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/revert.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/revert",
+      "retrieved": "2026-12-10T19:41:50.492777+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/revert",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/update",
+      "retrieved": "2026-12-10T19:41:50.846992+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations",
+      "retrieved": "2026-12-10T19:41:51.369367+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.transformations",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/create.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/create",
+      "retrieved": "2026-12-10T19:41:50.798293+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/create",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/delete",
+      "retrieved": "2026-12-10T19:41:50.752866+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/get",
+      "retrieved": "2026-12-10T19:41:50.846992+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/list",
+      "retrieved": "2026-12-10T19:41:51.391794+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/revert.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/revert",
+      "retrieved": "2026-12-10T19:41:50.953080+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/revert",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/update",
+      "retrieved": "2026-12-10T19:41:51.176189+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/create.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/create",
+      "retrieved": "2026-12-10T19:41:51.139575+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/create",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/delete",
+      "retrieved": "2026-12-10T19:41:51.080525+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/get",
+      "retrieved": "2026-12-10T19:41:51.184191+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/list",
+      "retrieved": "2026-12-10T19:41:51.274809+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/revert.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/revert",
+      "retrieved": "2026-12-10T19:41:51.607255+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/revert",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/update",
+      "retrieved": "2026-12-10T19:41:51.464756+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/create.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/create",
+      "retrieved": "2026-12-10T19:41:51.851973+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/create",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/delete",
+      "retrieved": "2026-12-10T19:41:51.633745+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/get",
+      "retrieved": "2026-12-10T19:41:51.615255+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/list",
+      "retrieved": "2026-12-10T19:41:51.594242+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/revert.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/revert",
+      "retrieved": "2026-12-10T19:41:51.709352+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/revert",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/update",
+      "retrieved": "2026-12-10T19:41:51.980048+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones",
+      "retrieved": "2026-12-10T19:41:51.371369+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.zones",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts",
+      "retrieved": "2026-12-10T19:41:47.881277+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/create.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/create",
+      "retrieved": "2026-12-10T19:41:53.179978+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/create",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/delete.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/delete",
+      "retrieved": "2026-12-10T19:41:53.339502+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/delete",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/get.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/get",
+      "retrieved": "2026-12-10T19:41:53.344205+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/get",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/list.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/list",
+      "retrieved": "2026-12-10T19:41:53.336504+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/list",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/update.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/update",
+      "retrieved": "2026-12-10T19:41:53.372351+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions/update",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions",
+      "retrieved": "2026-12-10T19:41:52.960098+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.user_permissions",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/api/v2/limits-quotas.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/api/v2/limits-quotas",
+      "retrieved": "2026-12-10T19:41:53.540960+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/api/v2/limits-quotas",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/server-side/intro.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/server-side/intro",
+      "retrieved": "2026-12-10T19:41:53.890662+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/server-side/intro",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "developers.google.com/tag-platform/tag-manager/server-side.md",
+      "source": "https://developers.google.com/tag-platform/tag-manager/server-side",
+      "retrieved": "2026-12-10T19:41:53.553674+00:00",
+      "final_url": "https://developers.google.com/tag-platform/tag-manager/server-side",
+      "content_type": "text/markdown"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/10718549.md",
+      "source": "https://support.google.com/tagmanager/answer/10718549?hl=en",
+      "retrieved": "2026-12-10T19:41:53.939667+00:00",
+      "final_url": "https://support.google.com/tagmanager/answer/10718549?hl=en",
+      "content_type": "text/html"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/14842866--ec07f9bd.md",
+      "source": "https://support.google.com/tagmanager/answer/14842866?hl=en",
+      "retrieved": "2026-12-10T19:42:33.504549+00:00",
+      "final_url": "https://support.google.com/tagmanager/answer/14842866?hl=en",
+      "content_type": "text/html"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/3281060--ec07f9bd.md",
+      "source": "https://support.google.com/tagmanager/answer/3281060?hl=en",
+      "retrieved": "2026-12-10T19:42:33.975913+00:00",
+      "final_url": "https://support.google.com/tagmanager/answer/3281060?hl=en",
+      "content_type": "text/html"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/6102821.md",
+      "source": "https://support.google.com/tagmanager/answer/6102821?hl=en",
+      "retrieved": "2026-12-10T19:41:53.999990+00:00",
+      "final_url": "https://support.google.com/tagmanager/answer/6102821?hl=en",
+      "content_type": "text/html"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/6103657.md",
+      "source": "https://support.google.com/tagmanager/answer/6103657?hl=en",
+      "retrieved": "2026-12-10T19:41:54.134195+00:00",
+      "final_url": "https://support.google.com/tagmanager/answer/6103657?hl=en",
+      "content_type": "text/html"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/6106899.md",
+      "source": "https://support.google.com/tagmanager/answer/6106899?hl=en",
+      "retrieved": "2026-12-10T19:41:54.255150+00:00",
+      "final_url": "https://support.google.com/tagmanager/topic/7683268?hl=en&visit_id=639325285149917369-3514947653&rd=1",
+      "content_type": "text/html"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/6107011--ec07f9bd.md",
+      "source": "https://support.google.com/tagmanager/answer/6107011?hl=en",
+      "retrieved": "2026-12-10T19:42:33.033080+00:00",
+      "final_url": "https://support.google.com/tagmanager/answer/6107011?hl=en",
+      "content_type": "text/html"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/6107163--ec07f9bd.md",
+      "source": "https://support.google.com/tagmanager/answer/6107163?hl=en",
+      "retrieved": "2026-12-10T19:42:32.511902+00:00",
+      "final_url": "https://support.google.com/tagmanager/answer/6107163?hl=en",
+      "content_type": "text/html"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/6311518.md",
+      "source": "https://support.google.com/tagmanager/answer/6311518?hl=en",
+      "retrieved": "2026-12-10T19:41:54.381082+00:00",
+      "final_url": "https://support.google.com/tagmanager/answer/6311518?hl=en",
+      "content_type": "text/html"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/7059647.md",
+      "source": "https://support.google.com/tagmanager/answer/7059647?hl=en",
+      "retrieved": "2026-12-10T19:41:54.525930+00:00",
+      "final_url": "https://support.google.com/tagmanager/answer/7059647?hl=en",
+      "content_type": "text/html"
+    },
+    {
+      "path": "support.google.com/tagmanager/answer/7679316--ec07f9bd.md",
+      "source": "https://support.google.com/tagmanager/answer/7679316?hl=en",
+      "retrieved": "2026-12-10T19:42:34.497108+00:00",
+      "final_url": "https://support.google.com/tagmanager/answer/7679316?hl=en",
+      "content_type": "text/html"
+    },
+    {
+      "path": "tagmanager.googleapis.com/discovery-v2.md",
+      "source": "https://tagmanager.googleapis.com/$discovery/rest?version=v2",
+      "retrieved": "2026-12-10",
+      "final_url": "https://tagmanager.googleapis.com/$discovery/rest?version=v2",
+      "content_type": "application/json"
+    }
+  ],
+  "documentation_index_checks": {
+    "https://developers.google.com/llms.txt": "HTTP 404",
+    "https://support.google.com/llms.txt": "Redirects to HTML homepage, not a documentation index",
+    "https://tagmanager.googleapis.com/llms.txt": "HTTP 404"
+  }
+}
