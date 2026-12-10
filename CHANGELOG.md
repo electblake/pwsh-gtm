@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Added the `$release-this` skill to review changes, choose a SemVer version, and publish releases on GitHub or GitLab.
 - Added `Connect-GoogleTagManager` to authorize read-only access through browser-based OAuth and return the Google Tag Manager SDK service.
 - Added `Get-GoogleTagManagerAccount` to list accessible accounts across all pages from a piped SDK service.
 - Documented how to build, import, and configure the module from source.
