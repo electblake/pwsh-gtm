@@ -8,6 +8,7 @@
 
 # Generated PowerShell module dependencies and release packages
 /GoogleTagManager/lib/
+/GoogleTagManager/skills/
 /GoogleTagManager-*.zip
 *.nupkg
 *.snupkg

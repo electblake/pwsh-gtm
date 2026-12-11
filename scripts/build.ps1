@@ -35,3 +35,13 @@ $assemblyText = "@($newline" + ($assemblies -join $newline) + "$newline    )"
 $manifestText = $manifestText.Substring(0, $extent.StartOffset) + $assemblyText +
     $manifestText.Substring($extent.EndOffset)
 Set-Content -LiteralPath $manifestPath -Value $manifestText -Encoding utf8 -NoNewline
+
+$skillsPath = Join-Path $modulePath 'skills'
+New-Item -ItemType Directory -Path $skillsPath -Force | Out-Null
+'google-tag-manager', 'gtm-module' | ForEach-Object {
+    $bundledSkill = Join-Path $skillsPath $_
+    if (Test-Path -LiteralPath $bundledSkill) {
+        Remove-Item -LiteralPath $bundledSkill -Recurse -Force
+    }
+    Copy-Item -LiteralPath (Join-Path $repositoryPath ".agents/skills/$_") -Destination $skillsPath -Recurse -Force
+}

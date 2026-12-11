@@ -34,6 +34,7 @@
         'Get-GtmTemplate'
         'Get-GtmTransformation'
         'Get-GtmZone'
+        'Install-GtmSkills'
     )
     CmdletsToExport = @()
     VariablesToExport = @()

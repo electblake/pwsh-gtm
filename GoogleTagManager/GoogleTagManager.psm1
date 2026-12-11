@@ -19,5 +19,6 @@
 . "$PSScriptRoot/public/Get-GtmTemplate.ps1"
 . "$PSScriptRoot/public/Get-GtmTransformation.ps1"
 . "$PSScriptRoot/public/Get-GtmZone.ps1"
+. "$PSScriptRoot/public/Install-GtmSkills.ps1"
 
-Export-ModuleMember -Function New-GtmProject, Remove-GtmProject, Connect-GoogleTagManager, Disconnect-GoogleTagManager, Get-GoogleTagManager, Get-GtmAccount, Get-GtmContainer, Get-GtmWorkspace, Get-GtmTag, Get-GtmTrigger, Get-GtmVariable, Get-GtmBuiltInVariable, Get-GtmClient, Get-GtmFolder, Get-GtmGtagConfig, Get-GtmTemplate, Get-GtmTransformation, Get-GtmZone
+Export-ModuleMember -Function New-GtmProject, Remove-GtmProject, Connect-GoogleTagManager, Disconnect-GoogleTagManager, Get-GoogleTagManager, Get-GtmAccount, Get-GtmContainer, Get-GtmWorkspace, Get-GtmTag, Get-GtmTrigger, Get-GtmVariable, Get-GtmBuiltInVariable, Get-GtmClient, Get-GtmFolder, Get-GtmGtagConfig, Get-GtmTemplate, Get-GtmTransformation, Get-GtmZone, Install-GtmSkills

@@ -56,6 +56,10 @@ It preserves runtime-specific dependency assets and updates the manifest's `Requ
 The dependency graph is recorded in `sdk/packages.lock.json`. Generated assemblies are ignored by Git; rebuild after cloning.
 For distribution, include the entire `GoogleTagManager` directory after building.
 
+Each build refreshes `google-tag-manager` and `gtm-module` in `GoogleTagManager/skills` from the project's `.agents/skills` directory.
+After importing the module, run `Install-GtmSkills` to copy both skills into `./.agents/skills` when the current directory contains an `.agents` folder. Otherwise, the command installs them in `$HOME/.agents/skills`.
+Pass `-Path` to specify the exact destination skills directory instead.
+
 ## Use
 
 Run `New-GtmProject` once with the Google Cloud CLI signed in. Preview setup with `New-GtmProject -WhatIf`.
