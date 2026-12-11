@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Added `install.ps1` to install the latest GitHub release through a temporary PowerShell repository.
+- Added `scripts/publish.ps1` and a mise task to publish the built package to PowerShell Gallery.
+
+### Changed
+
+- Updated the README with PowerShell Gallery installation and command discovery.
+- Moved build, test, publishing, and plugin marketplace instructions to `CONTRIBUTORS.md`.
+
 ## [0.2.0] - 2026-12-10
 
 ### Added

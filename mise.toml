@@ -4,3 +4,7 @@ gcloud = "latest"
 gh = "latest"
 glab = "latest"
 powershell = "7"
+
+[tasks.publish]
+env._.file = "secrets/psgallery.env"
+run = "pwsh -NoProfile -File scripts/publish.ps1"

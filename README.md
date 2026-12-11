@@ -2,30 +2,26 @@
 
 Inspect Google Tag Manager accounts, containers, workspaces, and tags with read-only access.
 
-## Install from GitHub
+## Install from PowerShell Gallery
 
-Run this in PowerShell 7.4 or later to install the latest [GitHub release](https://github.com/electblake/pwsh-gtm/releases/latest) for your account.
+Install [GoogleTagManager](https://www.powershellgallery.com/packages/GoogleTagManager) for your account in PowerShell 7.4 or later.
 
 ```powershell
-& ([scriptblock]::Create((Invoke-RestMethod https://raw.githubusercontent.com/electblake/pwsh-gtm/main/install.ps1)))
+Install-PSResource -Name GoogleTagManager -Repository PSGallery -Scope CurrentUser -TrustRepository
 ```
 
-The [installer](install.ps1) downloads the compiled package and uses `Install-PSResource` to place it in your user module directory. It then unregisters the temporary repository and deletes the download. Run the same command to install a newer release.
+List the available commands:
+
+```powershell
+Get-Command -Module GoogleTagManager
+```
 
 On Linux, session commands require an existing user configuration directory (normally `~/.config`).
 
-## Claude Code marketplace
-
-The `pwsh-gtm` marketplace in [.claude-plugin/marketplace.json](.claude-plugin/marketplace.json) exposes the `google-tag-manager` plugin. Its [manifest](.claude-plugin/plugin.json) maps `google-tag-manager` and `gtm-module` directly from `.agents/skills`, excluding `release-this`.
-
-In Claude Code's plugin manager, add this repository as a marketplace and install `google-tag-manager` from `pwsh-gtm`. Live service requests require the PowerShell module to be installed and configured.
-
-See Claude Code's [marketplace guide](https://code.claude.com/docs/en/plugins/create-marketplace).
-
-## Built-in help from a source checkout
+## Built-in help
 
 ```powershell
-Import-Module ./GoogleTagManager
+Import-Module GoogleTagManager
 Get-Help about_GoogleTagManager
 ```
 
