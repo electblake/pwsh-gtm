@@ -4,11 +4,11 @@ Inspect Google Tag Manager accounts, containers, workspaces, and tags with read-
 
 ## Install from GitHub
 
-[Download GoogleTagManager.0.1.0.nupkg](https://github.com/electblake/pwsh-gtm/releases/download/v0.1.0/GoogleTagManager.0.1.0.nupkg) into a dedicated folder. Open PowerShell 7.4 or later in that folder and run these two commands:
+[Download GoogleTagManager.0.2.0.nupkg](https://github.com/electblake/pwsh-gtm/releases/download/v0.2.0/GoogleTagManager.0.2.0.nupkg) into a dedicated folder. Open PowerShell 7.4 or later in that folder and run these two commands:
 
 ```powershell
 Register-PSResourceRepository -Name GtmRelease -Uri (Get-Location).Path
-Install-PSResource -Name GoogleTagManager -Version 0.1.0 -Repository GtmRelease -Scope CurrentUser -TrustRepository
+Install-PSResource -Name GoogleTagManager -Version 0.2.0 -Repository GtmRelease -Scope CurrentUser -TrustRepository
 ```
 
 PowerShell registers this folder as `GtmRelease` and installs the compiled module for your account. For updates, download the new package into the same folder and run only the install command with the new version.
