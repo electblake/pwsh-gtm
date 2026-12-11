@@ -5,7 +5,7 @@ description: Install, load, and use the GoogleTagManager PowerShell module to in
 
 # GTM Module
 
-Use the module's exported commands for service requests. Consult [$google-tag-manager](../google-tag-manager/SKILL.md) for general knowledge, resource relationships, and API semantics. Keep service execution here.
+Use the module's exported commands when they support the requested operation. Consult [$google-tag-manager](../google-tag-manager/SKILL.md) for general knowledge, resource relationships, and API semantics. Keep service execution here.
 
 ## Install from source and load
 
@@ -31,7 +31,7 @@ Get-Help Get-GtmTag -Examples | Out-String
 Get-Help Get-GtmTag -Full | Out-String
 ```
 
-Keep examples in the module's command help. Adapt them to the user's target using real IDs. If no export supports the operation, report the gap without recreating the client or calling REST directly.
+Keep examples in the module's command help. Adapt them to the user's target using real IDs. If the module has no command for the requested operation, use the Google SDK or the [GTM REST API](https://developers.google.com/tag-platform/tag-manager/api/reference/rest) directly. Check the endpoint's OAuth scope and the target workspace before sending a write request. The module signs in with read-only access.
 
 ## Query the service
 
