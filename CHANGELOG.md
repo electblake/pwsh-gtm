@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-10
+
 ### Changed
 
 - Listed `Install-Module` first in the README and simplified both PowerShell Gallery installation commands to require only the module name.
