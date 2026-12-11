@@ -32,7 +32,7 @@ Resolve ambiguous destinations or unsupported providers before making changes.
 
 ## Build the release assets
 
-For installable projects, identify the package users install from the README, build scripts, and prior releases. Build from a clean copy of the exact release candidate. Include compiled dependencies, runtime files, help, and bundled resources. For this repository, run the root build script and select the matching `dist/GoogleTagManager.X.Y.Z.nupkg` produced by `Compress-PSResource`.
+For installable projects, identify the package users install from the README, build scripts, and prior releases. Build from a clean copy of the exact release candidate. Include compiled dependencies, runtime files, help, and bundled resources. For GoogleTagManager, use [$build-this](../build-this/SKILL.md) after setting the release version.
 
 Inspect the package contents and version. Install the built asset in an isolated user environment and verify discovery and loading outside the checkout. Record the exact filenames and SHA-256 hashes. Stop before pushing if a required package is missing or unusable. For CI-owned packaging, verify the pipeline produces and attaches those files before reporting success.
 
@@ -59,4 +59,4 @@ Pass each verified package path after the tag in the provider's release creation
 
 Inspect GitHub's `assets` or GitLab's `assets.links` for the expected package filenames. Automatic source archives do not satisfy an installable project's package requirement. Download each published asset from its user-facing link, compare its SHA-256 hash with the build, and repeat the README installation in a fresh environment. Verify the installed version and a representative command outside the source tree.
 
-Inspect each operation before proceeding. On failure, stop and report the failed operation and confirmed remote state. After verification, return the version, tag, commit SHA, release URL, and direct package links.
+Inspect each operation before proceeding. On failure, stop and report the failed operation and confirmed remote state. After verification, return the version, tag, commit SHA, release URL, direct package links, and SHA-256 hashes. If the user also requested PowerShell Gallery publication, pass these details to [$publish-this](../publish-this/SKILL.md).

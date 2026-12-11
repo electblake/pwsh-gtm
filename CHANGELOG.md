@@ -10,6 +10,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Added `$publish-this` to publish the verified release package to PowerShell Gallery and check installation.
+- Added `$build-this` to build and verify the local PowerShell module package.
+
+### Changed
+
+- Linked `$build-this`, `$release-this`, and `$publish-this` to document how the same verified package moves from build to release to PowerShell Gallery.
 
 ## [0.2.1] - 2026-12-10
 

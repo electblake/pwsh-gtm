@@ -5,7 +5,7 @@ description: Publish the verified PowerShell module package from a completed $re
 
 # Publish This
 
-Start from the completed [release-this](../release-this/SKILL.md) result. Keep checks read-only unless the user requested Gallery publication. This workflow uses an existing release and preserves its version, tag, and package.
+Start from the completed [$release-this](../release-this/SKILL.md) result. It used [$build-this](../build-this/SKILL.md) to create the package before tagging. Publish the verified release asset without rebuilding it. Keep checks read-only unless the user requested Gallery publication.
 
 ## Identify the exact package
 
