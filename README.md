@@ -4,10 +4,16 @@ Inspect Google Tag Manager accounts, containers, workspaces, and tags with read-
 
 ## Install from PowerShell Gallery
 
-Install [GoogleTagManager](https://www.powershellgallery.com/packages/GoogleTagManager) for your account in PowerShell 7.4 or later.
+Install [GoogleTagManager](https://www.powershellgallery.com/packages/GoogleTagManager) in PowerShell 7.4 or later.
 
 ```powershell
-Install-PSResource -Name GoogleTagManager -Repository PSGallery -Scope CurrentUser -TrustRepository
+Install-Module GoogleTagManager
+```
+
+Or use PSResourceGet.
+
+```powershell
+Install-PSResource GoogleTagManager
 ```
 
 List the available commands:
