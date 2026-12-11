@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-12-11
+
 ### Fixed
 
 - Fixed the GTM module skill to use the Google SDK or REST API for supported operations without a matching cmdlet.
