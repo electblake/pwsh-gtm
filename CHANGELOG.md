@@ -11,9 +11,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Added the `$release-this` skill to review changes, choose a SemVer version, and publish releases on GitHub or GitLab.
 - Added `Connect-GoogleTagManager` to authorize read-only access through browser-based OAuth and return the Google Tag Manager SDK service.
-- Added `Get-GoogleTagManagerAccount` to list accessible accounts across all pages from a piped SDK service.
+- Added `Get-GtmAccount` to list accessible accounts across all pages from a piped SDK service.
+- Added container, workspace, and workspace element listing by parent IDs with automatic pagination.
+- Added direct resource lookup by ID and built-in variable filtering by `-Type`.
+- Added `New-GtmProject` and `Remove-GtmProject` to configure or remove a Google Cloud project and local OAuth settings.
+- Added `Get-GoogleTagManager` and `Disconnect-GoogleTagManager` to inspect and clear saved sessions.
+- Added PowerShell help for all public commands.
 - Documented how to build, import, and configure the module from source.
 
 ### Changed
 
 - Renamed the `$gtm` project skill to `$google-tag-manager` and updated its bundled reference description.
+- Renamed `Get-GoogleTagManagerAccount` to `Get-GtmAccount` and enabled automatic session reuse across resource commands.
+- Required `Connect-GoogleTagManager -Force` to replace an existing session.
+
+### Fixed
+
+- Stopped routine builds and tests from creating binary logs in the repository root.

@@ -15,7 +15,26 @@
         'lib/System.CodeDom.dll'
         'lib/System.Management.dll'
     )
-    FunctionsToExport = @('Connect-GoogleTagManager', 'Get-GoogleTagManagerAccount')
+    FunctionsToExport = @(
+        'New-GtmProject'
+        'Remove-GtmProject'
+        'Connect-GoogleTagManager'
+        'Disconnect-GoogleTagManager'
+        'Get-GoogleTagManager'
+        'Get-GtmAccount'
+        'Get-GtmContainer'
+        'Get-GtmWorkspace'
+        'Get-GtmTag'
+        'Get-GtmTrigger'
+        'Get-GtmVariable'
+        'Get-GtmBuiltInVariable'
+        'Get-GtmClient'
+        'Get-GtmFolder'
+        'Get-GtmGtagConfig'
+        'Get-GtmTemplate'
+        'Get-GtmTransformation'
+        'Get-GtmZone'
+    )
     CmdletsToExport = @()
     VariablesToExport = @()
     AliasesToExport = @()

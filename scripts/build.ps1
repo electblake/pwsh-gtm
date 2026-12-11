@@ -9,8 +9,7 @@ $libraryPath = Join-Path $modulePath 'lib'
 $projectPath = Join-Path $repositoryPath 'sdk/Gtm.Dependencies.csproj'
 $manifestPath = Join-Path $modulePath 'GoogleTagManager.psd1'
 
-dotnet build $projectPath --configuration Release --output $libraryPath `
-    "-bl:$repositoryPath/build-{}.binlog"
+dotnet build $projectPath --configuration Release --output $libraryPath
 
 # Keep the interactive OAuth receiver assembly; omit its build metadata.
 Remove-Item -LiteralPath @(

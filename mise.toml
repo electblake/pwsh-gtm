@@ -1,3 +1,6 @@
 [tools]
 dotnet = "9"
+gcloud = "latest"
+gh = "latest"
+glab = "latest"
 powershell = "7"

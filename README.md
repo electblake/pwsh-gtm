@@ -1,10 +1,45 @@
 # PowerShell Google Tag Manager module
 
 A minimal PowerShell module using the official [Google Tag Manager .NET SDK](https://developers.google.com/tag-platform/tag-manager/api/v2/libraries).
-It exports two functions:
+Authentication commands use `GoogleTagManager` in the noun. All other commands use `Gtm`.
 
-- `Connect-GoogleTagManager` signs in through the browser and returns the SDK's `Google.Apis.TagManager.v2.TagManagerService`.
-- `Get-GoogleTagManagerAccount` accepts the SDK service through the pipeline and returns account objects from every page accessible to the signed-in user.
+- `Connect-GoogleTagManager` starts browser sign-in and returns the SDK client. If a session already exists, it warns and returns no client. Use `Connect-GoogleTagManager -Force` to clear the local session before signing in again.
+- `Disconnect-GoogleTagManager` clears the current connection and its cached token. It keeps the project, client JSON and INI file.
+- `Get-GoogleTagManager | Measure-Object` counts one session when the module has a connection or the configured client has a saved OAuth token, including after a module reload. Otherwise it counts zero. Inspection reports the project, client ID, authentication type, requested scopes, UTC token expiry and INI path without refreshing the token or checking access with Google.
+- `Get-GoogleTagManager -Verbose` also prints the Google Tag Manager account list URL on the verbose stream.
+- `Get-GtmAccount` uses the most recent connection in the module session or a piped SDK client. It returns account objects with properties such as `AccountId`, `Name`, and `Path`.
+- `Get-GtmContainer` requires `-AccountId`. `Get-GtmWorkspace` also requires `-ContainerId`.
+- Workspace commands require `-AccountId`, `-ContainerId`, and `-WorkspaceId`. Use the numeric container ID, not the public `GTM-...` code.
+
+- Each `Get-Gtm*` command lists all pages by default. Supply the resource’s own ID to fetch one item directly, for example `Get-GtmTag -AccountId 1 -ContainerId 2 -WorkspaceId 3 -TagId 42`. Built-in variables have no ID. Use `Get-GtmBuiltInVariable` with `-Type pagePath` to filter by type.
+
+| Workspace elements | Commands |
+| --- | --- |
+| Tags, triggers, and variables | `Get-GtmTag`, `Get-GtmTrigger`, `Get-GtmVariable`, `Get-GtmBuiltInVariable` |
+| Folders, templates, and zones | `Get-GtmFolder`, `Get-GtmTemplate`, `Get-GtmZone` |
+| Clients, transformations, and Google tag configurations | `Get-GtmClient`, `Get-GtmTransformation`, `Get-GtmGtagConfig` |
+
+## Google Tag Manager lexicon
+
+```text
+Account
+└── Container
+    └── Workspace
+        ├── Tags
+        ├── Triggers
+        └── Variables
+```
+
+| Term | Description |
+| --- | --- |
+| Account | The top-level Tag Manager resource. It contains one or more containers and is where user permissions are managed. |
+| Container | Holds a tagging configuration and its workspaces. |
+| Workspace | A draft area for editing a container's configuration before creating a version. |
+| Tags | Code that runs when triggered, often to send measurement data to a service such as Google Analytics. |
+| Triggers | Rules that listen for events and specify when tags fire. |
+| Variables | Named values used by tags and trigger conditions, such as the current page URL. |
+
+Sources: [Google Tag Manager API overview](https://developers.google.com/tag-platform/tag-manager/api/v2#conceptual_overview) and [Components of Google Tag Manager](https://support.google.com/tagmanager/answer/6103657?hl=en).
 
 ## Build and import from source
 
@@ -23,20 +58,15 @@ For distribution, include the entire `GoogleTagManager` directory after building
 
 ## Use
 
-Enable the Tag Manager API in your Google Cloud project, configure the OAuth consent screen, and create an OAuth client with application type **Desktop app**.
-This client registration and its downloaded JSON are required before the first login; opening the browser cannot create the OAuth client registration.
-Save the downloaded client JSON as `client_secret.json` in Downloads, then copy it to your user configuration directory:
+Run `New-GtmProject` once with the Google Cloud CLI signed in. Preview setup with `New-GtmProject -WhatIf`.
 
-```powershell
-Get-Item -LiteralPath ~/Downloads/client_secret.json |
-    Copy-Item -Destination (
-        Join-Path ([Environment]::GetFolderPath('ApplicationData')) 'GoogleTagManager' |
-            ForEach-Object { [IO.Directory]::CreateDirectory($_).FullName } |
-            Join-Path -ChildPath 'client_secret.json'
-    )
-```
+1. Paste an existing project ID from the list, press Enter to resume the recorded project, or type `NEW` to create one. Only `NEW` starts project creation.
+2. Setup enables the Tag Manager API and opens Google Auth Platform. For a new app, choose **Get started**. Enter **PowerShell GTM** as the app name. Select the support email and enter the contact email printed by the command. Choose **Internal** for your organization only or **External** for other Google accounts. Review the policy and finish setup.
+3. Under **Data Access**, add `https://www.googleapis.com/auth/tagmanager.readonly` and save. For an external app in testing, add the sign-in email under **Audience → Test users**.
+4. Under **Clients → Create client**, select **Desktop app** and enter **PowerShell GTM Desktop**. Choose **Create**, then **Download JSON**. Paste the downloaded file path at the PowerShell prompt. Setup saves the absolute path as `ClientSecretPath` in your per-user `GoogleTagManager/config.ini`. Keep the original JSON in place. If you move it, update that entry.
 
-If the OAuth app is in testing, add your Google account as a test user.
+Run `Remove-GtmProject -WhatIf` to preview removal. For a module-created project, confirming `Remove-GtmProject` schedules the **entire Google Cloud project** for deletion, including resources added later. For a pre-existing project, removal only cleans up the local setup record, INI and matching cached token. The original JSON is preserved. The cloud project and its API settings remain in place.
+
 See Google's [desktop OAuth setup](https://developers.google.com/identity/protocols/oauth2/native-app) and [Tag Manager authorization guide](https://developers.google.com/tag-platform/tag-manager/api/v2/authorization).
 
 When no session exists, login displays the Google authorization URL and asks whether to open it automatically. Choose `y` to launch your system browser or `n` to open the displayed URL yourself. The command waits for sign-in and consent through a local loopback callback, using OAuth 2.0 with PKCE. A cached session skips the prompt.
@@ -44,7 +74,11 @@ The requested scope is `https://www.googleapis.com/auth/tagmanager.readonly`; th
 
 ```powershell
 Import-Module ./GoogleTagManager
-Connect-GoogleTagManager | Get-GoogleTagManagerAccount
+Get-GtmAccount
+Get-GtmAccount | Select-Object -ExpandProperty AccountId
+Get-GtmContainer -AccountId 123456
+Get-GtmWorkspace -AccountId 1 -ContainerId 2
+Get-GtmTag -AccountId 1 -ContainerId 2 -WorkspaceId 3
 ```
 
 Account listing follows pagination automatically. For direct SDK list calls, use each response's `NextPageToken` with the next request's `PageToken` when present.
@@ -57,9 +91,9 @@ Client configuration and OAuth tokens use `[Environment]::GetFolderPath('Applica
 | macOS | `~/Library/Application Support/GoogleTagManager` |
 
 These paths follow the platform's [.NET application data location](https://learn.microsoft.com/en-us/dotnet/api/system.environment.specialfolder) ([macOS behavior](https://learn.microsoft.com/en-us/dotnet/core/compatibility/core-libraries/8.0/getfolderpath-unix)).
-`Connect-GoogleTagManager` takes no configuration parameters; it reads the application registration from this user directory.
+`Connect-GoogleTagManager` takes no configuration parameters; it reads the JSON at the path in `config.ini`. Every resource command connects automatically on first use and reuses cached authorization across PowerShell sessions.
 The SDK caches OAuth tokens as unencrypted JSON in the `oauth` subdirectory, keyed by OAuth client ID.
-Later calls reuse that authorization and refresh expired access tokens. Delete that client's cached token to sign in again or switch Google accounts.
+Resource commands reuse saved authorization and refresh expired access tokens. To switch Google accounts, run `Connect-GoogleTagManager -Force`.
 SDK automatic exponential backoff is disabled. Failures surface directly to the caller.
 
 ## Tests

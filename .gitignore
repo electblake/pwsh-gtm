@@ -1,3 +1,5 @@
+/secrets/
+
 # .NET build output (at any project depth)
 [Bb]in/
 [Oo]bj/
