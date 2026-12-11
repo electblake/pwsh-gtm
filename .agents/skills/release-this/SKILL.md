@@ -1,6 +1,6 @@
 ---
 name: release-this
-description: Review commits and changelogs, recommend a SemVer version, prepare project metadata, and publish a tagged Git release on GitHub with gh or GitLab with glab.
+description: Review commits and changelogs, select a SemVer version, build and test distribution packages, and publish and verify release assets on GitHub with gh or GitLab with glab.
 ---
 
 # Release This
@@ -30,6 +30,12 @@ Resolve ambiguous destinations or unsupported providers before making changes.
 - Follow the project's changelog format. For Keep a Changelog, move reviewed entries below Unreleased into `## [X.Y.Z] - YYYY-MM-DD`, preserving categories and comparison links. Save the reviewed release notes for this version alone in a UTF-8 file outside the worktree.
 - Run the project's documented build and tests. Check the resulting version against the planned tag and release notes. Inspect the staged diff for unrelated changes. Check whether CI publishes on push or tag creation so only one publisher creates the release.
 
+## Build the release assets
+
+For installable projects, identify the package users install from the README, build scripts, and prior releases. Build from a clean copy of the exact release candidate. Include compiled dependencies, runtime files, help, and bundled resources. For this repository, run the root build script and select the matching `dist/GoogleTagManager.X.Y.Z.nupkg` produced by `Compress-PSResource`.
+
+Inspect the package contents and version. Install the built asset in an isolated user environment and verify discovery and loading outside the checkout. Record the exact filenames and SHA-256 hashes. Stop before pushing if a required package is missing or unusable. For CI-owned packaging, verify the pipeline produces and attaches those files before reporting success.
+
 ## Push and tag with Git
 
 Use the same Git sequence for both providers. Confirm that the proposed tag and hosted release are unused. Commit just the prepared release changes, when present. Record the exact release commit SHA.
@@ -47,4 +53,10 @@ For direct publication, pass the exact pushed tag as the positional argument to 
 | [GitHub](https://cli.github.com/manual/gh_release_create) | Use `gh` with `--verify-tag` and `--title` set to the release title. | Request `tagName,url,isDraft,isPrerelease,publishedAt,body` with `--json`. Check the tag, notes and publication time. For a stable release, both flags must be false. |
 | [GitLab](https://docs.gitlab.com/cli/release/create/) | Use `glab` with `--no-update` and `--name` set to the release title. | Use `--output json`. Check `tag_name`, `commit.id`, `description`, and `released_at` against the published release. Use `_links.self` for its URL. |
 
-Inspect each operation before proceeding. On failure, stop and report the failed operation and confirmed remote state. After verification, return the version, tag, commit SHA, and release URL.
+Pass each verified package path after the tag in the provider's release creation command. For an existing release missing an asset, verify its tag against the source commit, build from that revision, and attach the missing file using the provider's `release upload` subcommand. Preserve existing assets and tags.
+
+## Verify the published download
+
+Inspect GitHub's `assets` or GitLab's `assets.links` for the expected package filenames. Automatic source archives do not satisfy an installable project's package requirement. Download each published asset from its user-facing link, compare its SHA-256 hash with the build, and repeat the README installation in a fresh environment. Verify the installed version and a representative command outside the source tree.
+
+Inspect each operation before proceeding. On failure, stop and report the failed operation and confirmed remote state. After verification, return the version, tag, commit SHA, release URL, and direct package links.

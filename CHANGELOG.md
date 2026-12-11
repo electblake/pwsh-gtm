@@ -17,6 +17,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Shortened the README to focus on built-in help and moved contributor conventions to `AGENTS.md`.
+- Simplified installation from GitHub to two PowerShell commands using the prebuilt package.
+- Updated `$release-this` to attach installable packages and verify downloads against the build.
 
 ## [0.1.0] - 2026-12-10
 
