@@ -1,6 +1,6 @@
 ---
 name: google-tag-manager
-description: Explain Google Tag Manager terminology, architecture, container behavior, and REST API v2 using bundled official references. Use for GTM configuration analysis and API planning; live API access is not implemented.
+description: Explain Google Tag Manager concepts, analyze configuration, plan REST API v2 use, and navigate GTM accounts, workspaces, and entities in the in-app browser.
 ---
 
 # Google Tag Manager
@@ -9,6 +9,8 @@ Use the local references to explain GTM and plan how to inspect its configuratio
 
 ## Read by task
 
+- Look up [entity definitions](references/entities.md) for GTM terms, relationships, exact API schema names, and Google's official descriptions.
+- Use [GTM browser URLs](references/browser-urls.md) to interpret links, build deep links from known IDs, and verify destinations in the signed-in in-app browser.
 - Start with [concepts and architecture](references/concepts.md) for terminology, object relationships, web/server execution, data layer behavior, publishing, permissions, and consent.
 - Read [API knowledge and resource map](references/api.md) for REST paths, identifiers, schemas, OAuth scopes, pagination, fingerprints, quotas, and the distinction between live and workspace configuration.
 - For exact fields and method contracts, follow the API resource map into the mirrors. The [v2 discovery document](references/google-tag-manager/2026-12-10/tagmanager.googleapis.com/discovery-v2.md) contains all method and schema definitions.
@@ -29,4 +31,4 @@ Read only the pages relevant to the question. Cite the bundled source path and i
 
 The bundled references contain a December 8, 2026 snapshot and a December 10 supplement that adds missing sources without recapturing existing pages. REST API version: `v2`; captured discovery revision: `20261207`. GTM itself has no pinned runtime release in this documentation set.
 
-Authentication, credential storage, API transport, and live instance operations remain undecided. Do not select or configure an API interaction mechanism merely because this skill is invoked.
+For browser navigation, reuse the user's signed-in GTM tab. For PowerShell service operations, use [$gtm-module](../gtm-module/SKILL.md).
