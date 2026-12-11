@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added `Get-GoogleTagManager` and `Disconnect-GoogleTagManager` to inspect and clear saved sessions.
 - Added PowerShell help for all public commands.
 - Documented how to build, import, and configure the module from source.
+- Added the `$gtm-module` skill to install and load `GoogleTagManager` and query GTM using live `Get-Help` examples.
 
 ### Changed
 
