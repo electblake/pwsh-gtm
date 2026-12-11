@@ -19,6 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added PowerShell help for all public commands.
 - Documented how to build, import, and configure the module from source.
 - Added the `$gtm-module` skill to install and load `GoogleTagManager` and query GTM using live `Get-Help` examples.
+- Added GTM browser URL patterns and a glossary of all 18 API resource types to `$google-tag-manager`, with links to Google’s documentation.
 - Bundled `$google-tag-manager` and `$gtm-module` with each build and added `Install-GtmSkills` to install them in the current project, in the user's home directory, or at a custom `-Path`.
 
 ### Changed
