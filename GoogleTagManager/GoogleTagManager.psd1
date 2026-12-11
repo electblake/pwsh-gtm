@@ -1,6 +1,7 @@
 @{
     RootModule = 'GoogleTagManager.psm1'
     ModuleVersion = '0.1.0'
+    Author = 'electblake'
     GUID = '32b693aa-f74f-49bd-959b-d81fc9d938de'
     Description = 'Google Tag Manager API v2 through the official Google .NET SDK.'
     PowerShellVersion = '7.4'

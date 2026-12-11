@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Added a Codex plugin marketplace mapping `$google-tag-manager` and `$gtm-module` from `.agents/skills`, excluding `$release-this`.
+- Added a Claude Code plugin marketplace mapping the same two GTM skills from `.agents/skills`, excluding `$release-this`.
+- Added `Get-Help about_GoogleTagManager` for setup, sign-in, and command discovery.
+- Added PowerShell module packaging to the build under `dist/`.
+
+### Changed
+
+- Shortened the README to focus on built-in help and moved contributor conventions to `AGENTS.md`.
+
 ## [0.1.0] - 2026-12-10
 
 ### Added

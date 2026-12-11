@@ -1,0 +1,20 @@
+TOPIC
+    about_GoogleTagManager
+
+SHORT DESCRIPTION
+    Browse Google Tag Manager accounts, containers, and workspaces in PowerShell.
+
+LONG DESCRIPTION
+    For first-time setup, sign in to the Google Cloud CLI and run New-GtmProject.
+    Choose an existing project or create one, then follow the prompts.
+
+    Run Get-GtmAccount to sign in through your browser and list your accounts.
+    Subsequent commands reuse your sign-in.
+
+    Use Get-GtmContainer and Get-GtmWorkspace to find the IDs for Get-GtmTag.
+    Omit -TagId to list every tag in the workspace, or supply it to get one tag.
+
+SEE ALSO
+    Get-Command -Module GoogleTagManager
+    Get-Help New-GtmProject -Full
+    Get-Help Get-GtmTag -Examples

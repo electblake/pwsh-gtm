@@ -1,0 +1,17 @@
+{
+  "name": "pwsh-gtm",
+  "owner": {
+    "name": "electblake"
+  },
+  "metadata": {
+    "description": "Google Tag Manager knowledge and PowerShell API v2 skills."
+  },
+  "plugins": [
+    {
+      "name": "google-tag-manager",
+      "source": "./",
+      "description": "Google Tag Manager concepts, browser navigation, and PowerShell API v2 workflows.",
+      "category": "development"
+    }
+  ]
+}

@@ -9,9 +9,21 @@
 
 ## PowerShell
 
+- Use `GoogleTagManager` for connection and session command nouns and `Gtm` for resource commands.
+- Import the module by directory. Keep each public function in a matching file under `GoogleTagManager/public` and helpers under `GoogleTagManager/private`.
+- Keep command usage and examples in PowerShell help. Refresh the README excerpt from `Get-Help about_GoogleTagManager` when the overview changes.
+- Keep resource lookups read-only. Follow all pages for lists and use a direct lookup when an ID is supplied. Keep user credentials outside the module.
+
 - Never add parameters unless explicitly instructed to do so. Adding parameters is not a valid implementation pattern or justification for expanding scope.
 - Never add additional outputs unless explicitly instructed to do so.
 - Always use pipelines in examples and as the preferred execution style. Pipe results directly between commands instead of assigning intermediate results to variables.
+
+## Build and distribution
+
+- Build from the repository root with PowerShell 7.4 or later and the .NET 8 SDK or later using `scripts/build.ps1`. Close sessions holding module DLLs before rebuilding on Windows.
+- Keep the NuGet dependency lock file in source control. Distribute the complete built module directory, including runtime assets and help. Keep generated assemblies out of Git.
+- Maintain the bundled skills in `.agents/skills`. Keep the marketplace and plugin manifests aligned with the distributed skills.
+- Run the suite under `tests` with Pester 5.7 or later. Keep automated tests independent of live Google credentials.
 
 ## Command and example verification
 

@@ -45,3 +45,7 @@ New-Item -ItemType Directory -Path $skillsPath -Force | Out-Null
     }
     Copy-Item -LiteralPath (Join-Path $repositoryPath ".agents/skills/$_") -Destination $skillsPath -Recurse -Force
 }
+
+$distPath = Join-Path $repositoryPath 'dist'
+New-Item -ItemType Directory -Path $distPath -Force | Out-Null
+Compress-PSResource -Path $modulePath -DestinationPath $distPath

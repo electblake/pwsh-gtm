@@ -1,0 +1,14 @@
+{
+  "name": "google-tag-manager",
+  "version": "0.1.0",
+  "description": "Google Tag Manager concepts, browser navigation, and PowerShell API v2 workflows.",
+  "author": {
+    "name": "electblake",
+    "url": "https://github.com/electblake"
+  },
+  "repository": "https://github.com/electblake/pwsh-gtm",
+  "skills": [
+    "./.agents/skills/google-tag-manager",
+    "./.agents/skills/gtm-module"
+  ]
+}

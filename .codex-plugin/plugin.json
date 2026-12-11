@@ -1,0 +1,27 @@
+{
+  "name": "google-tag-manager",
+  "version": "0.1.0",
+  "description": "Google Tag Manager concepts, browser navigation, and PowerShell API v2 workflows.",
+  "author": {
+    "name": "electblake",
+    "url": "https://github.com/electblake"
+  },
+  "repository": "https://github.com/electblake/pwsh-gtm",
+  "skills": [
+    "./.agents/skills/google-tag-manager",
+    "./.agents/skills/gtm-module"
+  ],
+  "interface": {
+    "displayName": "Google Tag Manager",
+    "shortDescription": "GTM knowledge and PowerShell",
+    "longDescription": "Explain Google Tag Manager, navigate its browser interface, and use the GoogleTagManager PowerShell module for API v2 requests. PowerShell workflows require PowerShell 7.4+, the .NET 8+ SDK, a module build, and Google authorization before live requests.",
+    "developerName": "electblake",
+    "category": "Developer Tools",
+    "capabilities": [
+      "GTM documentation",
+      "Browser navigation",
+      "PowerShell API workflows"
+    ],
+    "websiteURL": "https://github.com/electblake/pwsh-gtm"
+  }
+}
