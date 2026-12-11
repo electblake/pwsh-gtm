@@ -25,7 +25,7 @@ Keep the README excerpt in sync with [the overview](GoogleTagManager/en-US/about
 
 ## Publish a release
 
-Use [release-this](.agents/skills/release-this/SKILL.md) to prepare the release and attach the tested package to GitHub. Publish that same file to PowerShell Gallery. [The publish script](scripts/publish.ps1) selects the package in `dist/` by the version in the module manifest.
+Use [release-this](.agents/skills/release-this/SKILL.md) to prepare the release and attach the tested package to GitHub. Then use [publish-this](.agents/skills/publish-this/SKILL.md) to publish that same file to PowerShell Gallery and verify installation. [The publish script](scripts/publish.ps1) selects the package in `dist/` by the version in the module manifest.
 
 The `publish` task in [mise.toml](mise.toml) loads `PSGALLERY_API_KEY` from the Git-ignored `secrets/psgallery.env` for that task only. Run `mise run publish` from the repository root. In CI, supply `PSGALLERY_API_KEY` through the process environment and run the publish script directly. Each Gallery upload requires a new version.
 

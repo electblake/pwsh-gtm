@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Added `$publish-this` to publish the verified release package to PowerShell Gallery and check installation.
+
 ## [0.2.1] - 2026-12-10
 
 ### Added

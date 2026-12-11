@@ -1,0 +1,3 @@
+interface:
+  display_name: "Publish This"
+  short_description: "Publish a verified release to PowerShell Gallery"
