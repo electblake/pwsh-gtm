@@ -4,14 +4,13 @@ Inspect Google Tag Manager accounts, containers, workspaces, and tags with read-
 
 ## Install from GitHub
 
-[Download GoogleTagManager.0.2.0.nupkg](https://github.com/electblake/pwsh-gtm/releases/download/v0.2.0/GoogleTagManager.0.2.0.nupkg) into a dedicated folder. Open PowerShell 7.4 or later in that folder and run these two commands:
+Run this in PowerShell 7.4 or later to install the latest [GitHub release](https://github.com/electblake/pwsh-gtm/releases/latest) for your account.
 
 ```powershell
-Register-PSResourceRepository -Name GtmRelease -Uri (Get-Location).Path
-Install-PSResource -Name GoogleTagManager -Version 0.2.0 -Repository GtmRelease -Scope CurrentUser -TrustRepository
+& ([scriptblock]::Create((Invoke-RestMethod https://raw.githubusercontent.com/electblake/pwsh-gtm/main/install.ps1)))
 ```
 
-PowerShell registers this folder as `GtmRelease` and installs the compiled module for your account. For updates, download the new package into the same folder and run only the install command with the new version.
+The [installer](install.ps1) downloads the compiled package and uses `Install-PSResource` to place it in your user module directory. It then unregisters the temporary repository and deletes the download. Run the same command to install a newer release.
 
 On Linux, session commands require an existing user configuration directory (normally `~/.config`).
 
